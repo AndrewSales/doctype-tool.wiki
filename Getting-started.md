@@ -1,6 +1,6 @@
 # Behaviour
 ## Reporting the `DOCTYPE`
-By default, and with no options specified, the tool emits the document passed in verbatim to standard output. This can be turned off by specifying option `-q`.
+By default, and with no options specified, the tool emits the document passed in verbatim to standard output, encoded as UTF-8. This can be turned off by specifying option `-q`.
 
 An XML report of any errors encountered by the (non-validating) parser, together with details of any `DOCTYPE` declaration, is emitted to standard error.
 
